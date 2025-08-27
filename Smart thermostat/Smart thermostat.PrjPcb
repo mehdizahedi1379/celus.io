@@ -1,0 +1,70 @@
+[Design]
+Version=1.0
+HierarchyMode=3
+AutoCrossReferences=1
+CrossRefSheetStyle=2
+CrossRefLocationStyle=1
+CrossRefPorts=3
+CrossRefCrossSheets=1
+CrossRefSheetEntries=1
+AllowPortNetNames=1
+CrossRefFollowFromMainSettings=0
+
+[Electrical Rules Check]
+Type59=1
+Type11=1
+
+[Document1]
+DocumentPath=sheet_1_Microcontroller.SchDoc
+ClassGenCCAutoRoomEnabled=0
+
+[Document2]
+DocumentPath=sheet_2_Batteries.SchDoc
+ClassGenCCAutoRoomEnabled=0
+
+[Document3]
+DocumentPath=sheet_3_Battery Management.SchDoc
+ClassGenCCAutoRoomEnabled=0
+
+[Document4]
+DocumentPath=sheet_4_Switching DC-DC Conversion.SchDoc
+ClassGenCCAutoRoomEnabled=0
+
+[Document5]
+DocumentPath=sheet_5_USB Connector.SchDoc
+ClassGenCCAutoRoomEnabled=0
+
+[Document6]
+DocumentPath=sheet_6_Temperature.SchDoc
+ClassGenCCAutoRoomEnabled=0
+
+[Document7]
+DocumentPath=sheet_7_Tactile Push Button.SchDoc
+ClassGenCCAutoRoomEnabled=0
+
+[Document8]
+DocumentPath=sheet_8_Tactile Push Button.SchDoc
+ClassGenCCAutoRoomEnabled=0
+
+[Document9]
+DocumentPath=sheet_9_Tactile Push Button.SchDoc
+ClassGenCCAutoRoomEnabled=0
+
+[Document10]
+DocumentPath=sheet_10_Tactile Push Button.SchDoc
+ClassGenCCAutoRoomEnabled=0
+
+[Document11]
+DocumentPath=sheet_11_OLED Screen.SchDoc
+ClassGenCCAutoRoomEnabled=0
+
+[Document12]
+DocumentPath=sheet_12_USB Bridge.SchDoc
+ClassGenCCAutoRoomEnabled=0
+
+[Document13]
+DocumentPath=sheet_13_Tactile Push Button.SchDoc
+ClassGenCCAutoRoomEnabled=0
+
+[Document14]
+DocumentPath=Smart thermostat.PcbDoc
